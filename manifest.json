@@ -1,0 +1,15 @@
+{
+  "name": "Lumi Custom (Freddy mic fix)",
+  "version": "0.5.14-freddy1",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "firmware.factory.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
